@@ -15,6 +15,11 @@ Ce cours présente les concepts essentiels des systèmes distribués et leur mis
       - [Couche de présentation](theorie-et-concepts/les-base-dune-api/les-differentes-couches-dune-api/un-exemple-dapi-avec-express/couche-de-presentation.md)
       - [Couche métier](theorie-et-concepts/les-base-dune-api/les-differentes-couches-dune-api/un-exemple-dapi-avec-express/couche-metier.md)
       - [Couche de données](theorie-et-concepts/les-base-dune-api/les-differentes-couches-dune-api/un-exemple-dapi-avec-express/couche-de-donnees.md)
+  
+### Slides supplémentaires
+
+- [Architecture (PDF)](assets/slides/exercice-2-slides.pdf)
+
 
 ## Laboratoires
 
