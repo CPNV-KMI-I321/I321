@@ -38,6 +38,8 @@ Ce cours présente les concepts essentiels des systèmes distribués et leur mis
 - [Exercice 1 — Méthodes et codes HTTP](https://github.com/CPNV-KMI-I321/I321-Exercices/blob/main/exercices/exercice-1.md)
 - [Exercice 2 — Architecture](https://github.com/CPNV-KMI-I321/I321-Exercices/blob/main/exercices/exercice-2.md)
 - [Exercice 2 — Slides supplémentaires (PDF)](assets/slides/exercice-2-slides.pdf)
+- [Exercice 3 — Docker](https://github.com/CPNV-KMI-I321/I321-Exercices/blob/main/exercices/exercice-3.md)
+- [Exercice 3 — Slides supplémentaires (PDF)](assets/slides/exercice-3-slides.pdf)
 
 ## Ressources et Suivi
 
