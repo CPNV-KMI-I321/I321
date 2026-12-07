@@ -19,7 +19,7 @@ Ce cours présente les concepts essentiels des systèmes distribués et leur mis
 ### Slides supplémentaires
 
 - [Architecture (PDF)](assets/slides/exercice-2-slides.pdf)
-
+- [Docker (PDF)](assets/slides/exercice-3-slides.pdf)
 
 ## Laboratoires
 
